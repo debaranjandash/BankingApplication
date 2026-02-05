@@ -18,7 +18,7 @@ public class BalanceServlet extends HttpServlet {
 
     @Override
     protected void doGet(HttpServletRequest req, HttpServletResponse resp)
-            throws ServletException, IOException {
+              throws ServletException, IOException {
 
         // Get existing session; do NOT create a new one
         HttpSession session = req.getSession(false);
